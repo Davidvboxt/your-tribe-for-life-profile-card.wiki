@@ -1,7 +1,11 @@
 # Onze Wiki
 
 ## Analyseren 
-bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdrachtgever, schrijven van een debriefing, maken van een todo lijst, inventarisatie van bestaande informatie, overzicht creëren, plannen, definition of done etc.
+In dit project moest ik voor het eerst werken met Prismic. Prismic is een framework dar marketeers de mogelijkheid geeft om pagina's snel vrij te geven en websitedoelen te bereiken. Lever een aangepaste paginabuilder die kan worden geïntegreerd in uw tech-stack.
+
+Omdat ik nog niks van Prismic af wist leek het mij verstandig om te beginnen met het doorlezen van documentatie waarin uitgelegd staat wat Prismic is en wat de voordelen daaraan zijn. Het voegt bijvoorbeeld een aantal superkrachten toe aan mijn website, zoals beeldoptimalisatie, inhoudsversiebeheer, planning en gebruikersrechten.
+
+### Installatie 
 
 ## Ontwerpen
 bijvoorbeeld: het maken van idee-schetsen, customer journey, breakdown chart, wireflows, navigatiestructuur en layout.
