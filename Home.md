@@ -13,17 +13,13 @@ Met deze opdracht wordt een optie gevraagd om uw project een naam te geven. Daar
 
 2. npx @slicemachine/init@latest
 
-
-
-
-
-### Installatie 
+Dit zorgt voor een nieuwe Prismic-repository (of laat u een bestaande specificeren).
 
 ## Ontwerpen
 bijvoorbeeld: het maken van idee-schetsen, customer journey, breakdown chart, wireflows, navigatiestructuur en layout.
 
 ## Bouwen
-bijvoorbeeld: toepassen van webtechnologie (HTML, CSS, JS), gebruik van tooling, werken volgens conventies en wetgeving, documenteren en bijhouden van een changelog.
+Alle content die ik voor mijn visitekaartje gebruik creeer ik in de c
 
 ## Integreren
 bijvoorbeeld: publiceren, live zetten, uploaden naar de server, toevoegen in een bestaand systeem, ftp-en.
