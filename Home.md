@@ -50,6 +50,36 @@ Alle content die ik voor mijn visitekaartje gebruik creëer ik in de CMS-project
 
 Deze pagina gebruikt de gegevens die ik uit Prismic heb opgehaald en worden gerenderd met Svelte-componenten.
 
+Daarnaast heb ik een router van SvelteKit gebruikt om pagina's en navigatie tussen verschillende pagina's van mijn website mogelijk te maken.
+
+```js
+const routes = [
+	{
+		type: 'page',
+		path: '/home'
+	},
+	{
+		type: 'members',
+		path: '/members'
+	}
+];
+
+/**
+ * Creates a Prismic client for the project's repository. The client is used to
+ * query content from the Prismic API.
+ *
+ * @param {prismic.ClientConfig} config - Configuration for the Prismic client.
+ */
+export const createClient = (config = {}) => {
+	const client = prismic.createClient(repositoryName, {
+		routes,
+		...config
+	});
+
+	return client;
+};
+```
+
 ## Integreren
 bijvoorbeeld: publiceren, live zetten, uploaden naar de server, toevoegen in een bestaand systeem, ftp-en.
 Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
