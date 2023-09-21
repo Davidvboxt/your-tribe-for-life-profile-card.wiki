@@ -81,4 +81,5 @@ export const createClient = (config = {}) => {
 ## Integreren
 bijvoorbeeld: publiceren, live zetten, uploaden naar de server, toevoegen in een bestaand systeem, ftp-en.
 Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
-.
+
+## Testen
