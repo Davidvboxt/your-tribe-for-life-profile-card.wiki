@@ -1,5 +1,3 @@
-# Onze Wiki
-
 ## Analyseren 
 In dit project moest ik voor het eerst werken met Prismic. Prismic is een framework dar marketeers de mogelijkheid geeft om pagina's snel vrij te geven en websitedoelen te bereiken. Lever een aangepaste paginabuilder die kan worden geïntegreerd in uw tech-stack.
 
